@@ -15,6 +15,7 @@ Sistema de Controle Interno e Auditoria da Secretaria de Estado de Desenvolvimen
 | Maquete v2 (azul institucional, relatórios com várias assinaturas, pool de checklists, trilha legível) | `maquete-v2/` e `SisControle_SEDES_maquete_v2.html` |
 | Maquete v3 (temas institucional, claro e escuro; faixa de notícias no topo; Configurações; Manutenção; guia da assinatura; cadastro de processo com abertura automática do checklist) | `maquete-v3/` e `SisControle_SEDES_maquete_v3.html` |
 | Maquete v4 (melhorias da análise: faixa só no painel, status simples para áreas, prazo do órgão em coluna, pareceres, busca global, assinatura sequencial com recusa e substituto, reincidência por tema, resumo diário para o SEI, checklist com anexos e salvamento automático, menu com Configurações e Manutenção em subitens) | `maquete-v4/` e `SisControle_SEDES_maquete_v4.html` |
+| Maquete v5 (estrutura da planilha de monitoramento da ASSCOIN com **dados anonimizados**; tela Visão da planilha com qualidade dos dados e de-para das colunas; logotipo do Governo do RJ) | `maquete-v5/` e `SisControle_SEDES_maquete_v5.html` |
 | Imagens do passo a passo da assinatura | `docs/assinatura/` |
 | Migrations, RLS, Edge Functions, PWA | Próxima etapa |
 
@@ -80,3 +81,12 @@ Também: área sem pré-seleção na distribuição, prazo sugerido = prazo do �
 6. **Resposta parcial fora do MVP**: entregas em partes viram mais itens na distribuição.
 
 Agenda: ao passar o mouse sobre um dia, uma caixa lista os eventos daquele dia.
+
+## Maquete v5 — planilha de monitoramento (01/12/2026)
+
+Por critério de segurança, **nenhum dado real fica no repositório**: números SEI, referências, assuntos e pessoas são fictícios.
+Ficaram iguais à planilha a estrutura (15 colunas), as origens, os macroprocessos, as áreas envolvidas, os prazos, os status e as lacunas.
+
+Pontos para validar com a ASSCOIN: sigla ASSCOIN; risco do macroprocesso depende de arquivo externo (#VALUE!);
+data de entrada vazia em todos; 14 de 18 sem prazo; minutas sem origem, macroprocesso e status; de-para dos status;
+áreas genéricas (SUBGAP, áreas técnicas, gestoras de contratos); coluna de analista inexistente.
