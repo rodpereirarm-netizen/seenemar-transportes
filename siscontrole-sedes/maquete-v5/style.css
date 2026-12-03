@@ -443,7 +443,7 @@ table.t { width: 100%; border-collapse: collapse; font-size: .875rem; }
 .public { min-height: 100%; display: grid; place-items: center; padding: 24px max(16px, env(safe-area-inset-right, 0px)) 24px max(16px, env(safe-area-inset-left, 0px)); background: linear-gradient(160deg, var(--gov) 0%, var(--gov-2) 55%, var(--bg) 55.2%); }
 .public-card { width: min(420px, 100%); background: var(--surface); border-radius: 14px; box-shadow: var(--shadow-lg); padding: 28px; display: flex; flex-direction: column; gap: 16px; border: 1px solid var(--line); }
 .public-card.wide { width: min(560px, 100%); }
-.public-brand { display: flex; gap: 12px; align-items: center; }
+.public-brand { display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
 .public-brand .brasao { width: 44px; height: 50px; }
 .verify-ok { display: flex; gap: 12px; align-items: center; padding: 14px; border-radius: 10px; background: var(--ok-soft); color: var(--ok); }
 .verify-ok .ico { width: 28px; height: 28px; flex: none; }
@@ -945,13 +945,17 @@ button.avatar:hover, button.avatar[aria-expanded="true"] { background: color-mix
 .xbar.semclass .b { background: #8a96a8; }
 @media (max-width: 720px) { #rel-grid { grid-template-columns: minmax(0, 1fr) !important; } }
 
-/* Logotipo do Governo do Estado do Rio de Janeiro (arte branca sobre o azul institucional) */
-.brasao-rj { display: inline-grid; place-items: center; background: #062a57; border-radius: 6px; padding: 3px; box-sizing: border-box; flex: none; }
+/* Logotipo oficial da SEDES (SVG vetorial; branca sobre azul, azul sobre fundo claro) */
+.brasao-rj { display: inline-grid; place-items: center; background: #215798; border-radius: 6px; padding: 3px; box-sizing: border-box; flex: none; }
 .brasao-rj img { width: 100%; height: 100%; object-fit: contain; display: block; }
-.logo-rj { display: inline-flex; align-items: center; background: #062a57; border-radius: 6px; padding: 5px 10px; flex: none; }
-.logo-rj img { height: 38px; width: auto; display: block; }
+.logo-rj { display: inline-flex; align-items: center; background: #215798; border-radius: 8px; padding: 8px 14px; flex: none; }
+.logo-rj img { height: 44px; width: auto; display: block; }
+.logo-rj .lg-a { display: none; }
 .topbar .logo-rj { padding: 0; background: transparent; }
-:root[data-tema="claro"] .topbar .logo-rj { background: #062a57; padding: 4px 8px; }
-.public-brand .logo-rj img { height: 44px; }
-.paper-head .logo-rj img { height: 38px; }
-@media (max-width: 720px) { .topbar .logo-rj img { height: 24px; } }
+:root[data-tema="claro"] .topbar .logo-rj .lg-b { display: none; }
+:root[data-tema="claro"] .topbar .logo-rj .lg-a { display: block; }
+.public-brand .logo-rj img { height: 52px; }
+.logo-doc { height: 46px; width: auto; display: block; flex: none; }
+.paper-head { align-items: center; }
+@media (max-width: 720px) { .topbar .logo-rj img { height: 26px; } .public-brand .logo-rj img { height: 40px; } }
+@media (max-width: 720px) { .topbar .logo-rj { display: none; } }

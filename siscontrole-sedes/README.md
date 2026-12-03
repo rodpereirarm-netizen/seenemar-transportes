@@ -16,6 +16,7 @@ Sistema de Controle Interno e Auditoria da Secretaria de Estado de Desenvolvimen
 | Maquete v3 (temas institucional, claro e escuro; faixa de notícias no topo; Configurações; Manutenção; guia da assinatura; cadastro de processo com abertura automática do checklist) | `maquete-v3/` e `SisControle_SEDES_maquete_v3.html` |
 | Maquete v4 (melhorias da análise: faixa só no painel, status simples para áreas, prazo do órgão em coluna, pareceres, busca global, assinatura sequencial com recusa e substituto, reincidência por tema, resumo diário para o SEI, checklist com anexos e salvamento automático, menu com Configurações e Manutenção em subitens) | `maquete-v4/` e `SisControle_SEDES_maquete_v4.html` |
 | Maquete v5 (estrutura da planilha de monitoramento da ASSCOIN com **dados anonimizados**; tela Visão da planilha com qualidade dos dados e de-para das colunas; logotipo do Governo do RJ) | `maquete-v5/` e `SisControle_SEDES_maquete_v5.html` |
+| Identidade visual oficial (SEDES / Governo do RJ) em SVG e PNG de alta resolução | `identidade-visual/` |
 | Imagens do passo a passo da assinatura | `docs/assinatura/` |
 | Migrations, RLS, Edge Functions, PWA | Próxima etapa |
 
